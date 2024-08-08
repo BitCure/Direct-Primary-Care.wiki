@@ -15,7 +15,7 @@ The DPC model eliminates the need for insurance billing for the covered services
 
 **Personalized Care:**
 
-With fewer patients per provider compared to traditional practices, DPC providers can offer more personalized and attentive care. They can spend more time with each patient, building stronger doctor-patient relationships.
+With fewer patients per provider compared to traditional practices, [Direct primary care](https://www.bitcure.com/) providers can offer more personalized and attentive care. They can spend more time with each patient, building stronger doctor-patient relationships.
 
 **Transparency:**
 
